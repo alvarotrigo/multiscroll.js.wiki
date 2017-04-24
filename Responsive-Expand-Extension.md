@@ -7,7 +7,7 @@ Define the breaking points by using the `responsiveHeight` or `responsiveWidth` 
 Then use the option `responsiveExpand: true`. For example:
 
 ```javascript
-$('#multiscroll).multiscroll({
+$('#multiscroll').multiscroll({
      responsiveWidth: 900,
      responsiveExpand: true
 });
