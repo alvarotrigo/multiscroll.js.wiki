@@ -29,3 +29,20 @@ If you want to change this and invert the order, you can use the `data-position`
     <div class="ms-section" data-position="5"></div>
 </div>
 ```
+
+## Hide some sides
+If you want to hide certain sides on responsive, just add the class `ms-hide` for that side and it will automatically be hidden on responsive. For example, here we will be hiding the right side of the 2nd section and the left side of the last section:
+
+```html
+ <div id="left-side" class="ms-left">
+     <div class="ms-section">Left 1</div>
+     <div class="ms-section">Left 2</div>
+     <div class="ms-section ms-hide">Left 3</div> <!-- to be hidden -->
+ </div>
+ 
+ <div id="right-side" class="ms-right">
+     <div class="ms-section">Right 1</div>
+     <div class="ms-section ms-hide">Right 2</div>  <!-- to be hidden -->
+     <div class="ms-section">Right 3</div>
+ </div>
+```
